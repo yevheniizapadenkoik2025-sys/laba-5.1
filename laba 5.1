@@ -1,0 +1,17 @@
+#include <iostream>
+#include <cmath>
+
+int h(float a, float b);  // прототип 
+int main()
+{
+    float s, t, res;
+    s = 2.0;
+    t = 3.0;
+    res=(pow(h(s,t), 4)+h(1,s*s+t*t))/(1+pow(h(s*t,1), 2));
+        std::cout <<res;
+}
+
+int h(float a, float b)  // визначення 
+{
+    return (a/(b * b + 1)+1/(a*a+b*b));
+}
